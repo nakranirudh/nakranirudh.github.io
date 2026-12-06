@@ -1,0 +1,68 @@
+{"0": {
+    "doc": "Home",
+    "title": "Anirudh Nakra (अनिरुद्ध नाकरा)",
+    "content": "Ph.D. student @ UMD ECE . Email: anakra at umd dot edu Google Scholar · GitHub · LinkedIn · CV . I work with Prof. Min Wu on trust in the era of generative AI. I study physical systems through surface authentication and microplastics sensing, digital systems through generative AI multimedia watermarking and robust AI4Science solutions, and societal systems through algorithmic fairness in multi-agent decision-making. ",
+    "url": "https://nakranirudh.github.io/#anirudh-nakra",
+    "relUrl": "/#anirudh-nakra"
+  },"1": {
+    "doc": "Home",
+    "title": "Background",
+    "content": "Education . | University of Maryland, College ParkPh.D. in Electrical and Computer EngineeringAdvisor: Prof. Min WuAug. 2023 – presentGPA: 4.0/4.0 | University of Maryland, College ParkM.S. in Electrical and Computer EngineeringAug. 2021 – Aug. 2023GPA: 4.0/4.0 | Delhi Technological University, Delhi, IndiaB.Tech. in Electronics and Communication EngineeringAdvisor: Prof. Asok DeAug. 2017 – May 2021GPA: 8.93/10 (top 5%) | . Industry Experience . | Dolby Laboratories and UMD Research CollaborationStudent Researcher working on 3D Gaussian Splatting and Generative AI WatermarkingFeb. 2026 – present . | Co-developed TraceSplat, reducing amortized watermark preparation time by a factor of 24–130 and storage by over 50-fold versus state-of-the-art 3D Gaussian Splatting watermarking baselines. | Developed a semantic evaluation that jointly measures detection, visual fidelity, and semantic drift for generative image watermarks. Scene-layout edits reduced detection to 1–9% across four methods at a 0.1% false-positive rate. | . | JPMorgan Chase and UMD Research CollaborationStudent Researcher working on Machine Learning FairnessMay 2025 – present . | Co-developed MAFE, a multi-agent reinforcement learning testbed for studying long-term trade-offs between utility and group fairness in lending, healthcare, and higher education. | Designed MAFE-Shock for fairness-aware reinforcement learning under semantically grounded societal perturbations, with centralized-critic PPO (F-MAPPO), independent PPO (F-IPPO), and transfer tests on held-out shocks. | . | Hughes Network Systems (Germantown, MD)Graduate Intern, Signal Processing AlgorithmsMay – Aug. 2022 . | Optimized the transmit modulator in the return-channel subsystem of a next-generation ASIC. | Designed a polyphase filter that reduced the required MIPS by 30%. | Deployed the transmit module on an FPGA, reducing runtime by 50% to under 10 ns. | Reduced demodulation noise to within 0.5% of the theoretical limit under phase and timing offsets. | . | . ",
+    "url": "https://nakranirudh.github.io/#background",
+    "relUrl": "/#background"
+  },"2": {
+    "doc": "Home",
+    "title": "Publications",
+    "content": "Show all Highlighted Societal Systems Digital Systems Physical Systems * Equal contribution. From To No publications match these filters. Trust in Societal Systems . Multi-Agent Learning · Fairness · Robust Decision-Making . | Checkit outMAFE: Enabling Equitable Algorithm Design in Multi-Agent Multi-Stage Decision-Making Systems Zachary Mcbride Lazri, Anirudh Nakra, Ivan Brugere, Danial Dervovic, Antigoni Polychroniadou, Furong Huang, Dana Dachman-Soled, and Min Wu ICML 2026 · PMLR 306:62941–62981 | Poster | Video | Code | MAFE-Shock: Robustness Benchmarking of Multi-Agent Decision Systems Anirudh Nakra, Zachary Lazri, Ivan Brugere, Antigoni Polychroniadou, Dana Dachman-Soled, and Min Wu Under review at an ML conference (submitted Nov. 2026) | . No publications match these filters. Trust in Digital Systems . Trustworthy AI · Generative AI Watermarking · 3D Vision · Agentic Computer Vision · Explainability . | Checkit outUnderstanding Semantic Perturbations on In-Processing Generative AI Watermarks Anirudh Nakra and Min Wu arXiv preprint, 2026 · Under review at an ML conference (submitted Nov. 2026) | Position: 3D Gaussian Splatting Watermarking Should Be Scenario-Driven and Threat-Model Explicit Yangfan Deng, Anirudh Nakra, and Min Wu arXiv preprint, 2026 · Under revision | Trace-Splat: Collusion-Resistant Watermarking for 3DGS Media Yangfan Deng, Anirudh Nakra, P. Guan, G. Su, and Min Wu Under review at an ML conference (submitted Nov. 2026) | CellSegAgent: A Multi-Agent Framework Harnessing Explainable Image Analysis and Deep Networks for Adaptive and Generalizable Cell Segmentation Nayeeb Rashid, Anirudh Nakra, E. Wu, and Min Wu Under review at an ML conference (submitted Nov. 2026) | . No publications match these filters. Sensing, ML, and Trust in Physical Systems . Cyber-Physical Security · Physiological Sensing · RF Hardware . | Checkit outPhysioGMC: Generalizable Multi-modal Coordination for Physiological Signals Mudi Zhang, Anirudh Nakra, and Min Wu IJCAI 2026 | Code | Checkit outExposing Vulnerabilities in Counterfeit Prevention Systems Utilizing Physically Unclonable Surface Features Anirudh Nakra, Nayeeb Rashid, Chau-Wai Wong, and Min Wu arXiv preprint, 2025 · Under revision | SoK: Fighting Counterfeits with Cyber-Physical Synergy Based on Physically-Unclonable Identifiers of Paper Surface Anirudh Nakra, Chau-Wai Wong, and Min Wu arXiv preprint, 2024 · Under revision | Surface-Based Authentication System for Integrated Circuit Chips Runze Liu, Anirudh Nakra*, Prasun Datta*, Chau-Wai Wong, and Min Wu arXiv preprint, 2024 · Under revision | Never-Miss-A-Beat: A Causal-CVAE Based Physiological Digital Twin Framework for Cardiovascular Health Xin Tian, Mudi Zhang, Anirudh Nakra, Zachary Lazri, Sushant Ranadive, and Min Wu Under review at an IEEE journal (submitted Dec. 2026) | Indoor Light Surface Authentication via Digital Twin Prasun Datta, Nayeeb Rashid, Anirudh Nakra, Chau-Wai Wong, and Min Wu Under review at an IEEE journal (submitted Dec. 2026) | Design of High Bandwidth Circularly Polarised Antipodal Vivaldi Array for 5G Application Anirudh Nakra, Abhijeet Vats, and Asok De IEEE International Conference for Emerging Technology (INCET), 2021 | . No publications match these filters. ",
+    "url": "https://nakranirudh.github.io/#publications",
+    "relUrl": "/#publications"
+  },"3": {
+    "doc": "Home",
+    "title": "Honors and Awards",
+    "content": "Show all . | Three Minute Thesis (3MT) campus and college winner (1 of 3), University of Maryland, College Park Watch talk2024 . ‘Seeing’ Invisible Microplastics by Quantum Guided Data ScienceClark School video · UMD Graduate School video · Slide . | NSF Regional I-Corps Cohort, University of Maryland, College Park2024 | Graduate Leaders in Academic Engineering Mentoring (GLEAM) Fellow, University of Maryland, College Park2023 | First Class with Distinction and Rank 1 Scholarship, Delhi Technological University2021 | . | Three Minute Thesis (3MT) campus and college winner (1 of 3), University of Maryland, College Park Watch talk2024 . ‘Seeing’ Invisible Microplastics by Quantum Guided Data ScienceClark School video · UMD Graduate School video · Slide . | NSF Regional I-Corps Cohort, University of Maryland, College Park2024 | Graduate Leaders in Academic Engineering Mentoring (GLEAM) Fellow, University of Maryland, College Park2023 | First Class with Distinction and Rank 1 Scholarship, Delhi Technological University2021 | Rank 1 Academic Scholarship (awarded to the top student), Delhi Technological University2020 – 2021 | Department High Achiever (top 3 of 180 students), Delhi Technological University2019 – 2021 | Merit Certificate in Mathematics, Ministry of Education, Government of India2017 | . ",
+    "url": "https://nakranirudh.github.io/#honors-and-awards",
+    "relUrl": "/#honors-and-awards"
+  },"4": {
+    "doc": "Home",
+    "title": "Teaching &amp; Mentoring Experience",
+    "content": ". | Capstone and TA MentorENEE408N: Capstone Design Project in Machine LearningSpring 2024, 2025 | LLM Adoption AdvisorAdvised UMD EIT on adopting LLM-based tools.Summer 2024 | Mentorship FellowCenter for the Improvement of Mentored Experiences in Research (CIMER)2023–2024 | Teaching AssistantENEE408N: Capstone Design Project in Machine LearningSpring 2022, 2023 | Teaching AssistantDATA603: Principles of Machine LearningFall 2021 | . ",
+    "url": "https://nakranirudh.github.io/#teaching--mentorship-experience",
+    "relUrl": "/#teaching--mentorship-experience"
+  },"5": {
+    "doc": "Home",
+    "title": "Mentees",
+    "content": ". | Eileen Wu, high school student, working on agentic biomedical computer vision2025–present | Anson Strauch, honors thesis at the University of Maryland on emerging topics in visual PUFs2025–2026 | Cristina Romera Medialdea, MS thesis on emerging topics in visual PUFs, now working in cybersecurity at Isdefe2024 | Elijah Bisong, high school student, worked on remote photoplethysmography (rPPG), now studying genetics at Purdue2023–2024 | . ",
+    "url": "https://nakranirudh.github.io/#mentees",
+    "relUrl": "/#mentees"
+  },"6": {
+    "doc": "Home",
+    "title": "Academic Service",
+    "content": ". | Reviewer, AAAI2027 | Reviewer, ACL2027 | Reviewer, ICASSP2023–2027 | Reviewer, ICIP2023–2026 | Volunteer, NAE Symposium: Closing Strategy Gaps for the Future of AI InfrastructureMarch 2026 | Volunteer, NSF and IEEE Workshop: Toward Explainable, Reliable, and Sustainable Machine Learning in Signal &amp; Data Science2023 | . ",
+    "url": "https://nakranirudh.github.io/#academic-service",
+    "relUrl": "/#academic-service"
+  },"7": {
+    "doc": "Home",
+    "title": "Additional Technical Projects",
+    "content": "Using Explanations for Uncovering Spurious Correlations . 2023 Python, PyTorch, Captum With Henok Gebeyehu. | Benchmarked five methods for detecting spurious cues in sentiment classification. Logistic regression recovered 81% of reference tokens, compared with 26% for LIME. | Tested across three datasets and found that gradient-based explanations surfaced context-specific bias candidates, while attention and LIME tended to flag similar words across domains. | . Image Inpainting for Object Removal . 2022 Python, TensorFlow, OpenCV . | Built an end-to-end object removal pipeline that used Mask R-CNN to isolate up to six objects in a single test scene. | Compared classical and deep learning inpainting on curated images. Classical methods held up on repeated patterns but struggled with large objects, where LaMa and GLIDE performed better. | . Underwater SLAM . 2022 MATLAB, Python, OpenCV, C++ With Henok Gebeyehu and William Chen. | Improved SLAM trajectory accuracy by up to 25% against ground truth and detected up to 12% more keypoints. | Led underwater color correction and contrast enhancement, comparing conventional methods with U-Nets and WaterGAN. | . Face Classification and Digit Recognition from Scratch . 2021 MATLAB, Python . | Implemented k-nearest neighbors, a Bayes classifier, SVMs, boosted SVMs, MDA, and PCA from scratch for face classification. | Benchmarked loss functions and solvers for digit recognition using LeNet and custom CNNs. | Applied transfer learning with Xception and Inception-v3 on the 10 Monkey Dataset. | . Fixed- and Floating-Point Modem Design . 2021 MATLAB With İsmail Coşandal. | Co-designed a BPSK modem that recorded no frame errors at around 10 dB SNR in floating-point simulations and approached the theoretical bit-error rate under noise, timing offsets, and Doppler shifts. | Optimized receiver processing and implemented a 16- and 32-bit fixed-point receiver for hardware with limited arithmetic precision. | . ",
+    "url": "https://nakranirudh.github.io/#additional-technical-projects",
+    "relUrl": "/#additional-technical-projects"
+  },"8": {
+    "doc": "Home",
+    "title": "Technical Skills",
+    "content": ". | Languages · Python, MATLAB, C++, C, Verilog, VHDL | Libraries · PyTorch, TensorFlow, scikit-learn, NumPy, pandas, SciPy, Matplotlib, OpenAI Gym, PettingZoo, Hugging Face Transformers, Diffusers, vLLM, OpenCV, Captum, gsplat | Hardware · Xilinx Vivado, Cadence Virtuoso, Spectre, OrCAD, PSpice | . ",
+    "url": "https://nakranirudh.github.io/#technical-skills",
+    "relUrl": "/#technical-skills"
+  },"9": {
+    "doc": "Home",
+    "title": "Hobbies",
+    "content": "Photography . &larr; &rarr; Central Park Zoo, New York City New York City Seattle, WA Snoqualmie Falls, WA Lake Sammamish, WA UMD Chapel, College Park UMD Campus, College Park Graduate Hills, College Park Graduate Hills, College Park College Park College Park Hyattsville, College Park Hyattsville, College Park The Wharf, Washington DC &times; &larr; &rarr; Favorite Media . | Interstellar Movie | The Secret Life of Walter Mitty Movie | The Death of Socrates Art | The Calling of Saint Matthew Art | The Life of Pablo Music | The Five People You Meet in Heaven Book | Vagabond Manga | Billy Bat Manga | . ",
+    "url": "https://nakranirudh.github.io/#photography",
+    "relUrl": "/#photography"
+  },"10": {
+    "doc": "Home",
+    "title": "Home",
+    "content": "About Background Publications Awards Mentoring Projects Skills Hobbies . ",
+    "url": "https://nakranirudh.github.io/",
+    "relUrl": "/"
+  }
+}
